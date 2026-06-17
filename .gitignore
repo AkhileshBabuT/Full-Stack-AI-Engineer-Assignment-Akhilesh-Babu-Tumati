@@ -1,0 +1,27 @@
+# Claude / project meta (do not publish)
+CLAUDE.md
+.scratch/
+.agents/
+
+# Dependencies
+node_modules/
+
+# Next.js
+agent-console/.next/
+agent-console/out/
+
+# Environment files
+.env.local
+.env*.local
+
+# Build outputs
+agent-console/.turbo/
+agent-console/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
